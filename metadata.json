@@ -1,0 +1,7 @@
+{
+  "name": "Taichung Travel Planner",
+  "description": "A smart travel assistant to plan a 3-day trip to Taichung's Dakeng and Houli Horse Ranch, featuring real-time event updates and weather integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
