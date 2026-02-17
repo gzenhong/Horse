@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>台中深呼吸：大坑與后里馬場三天兩夜指南</title>
-    <meta name="description" content="專為自然愛好者設計的台中三天兩夜行程，包含大坑步道、后里馬場馬術活動、在地必吃美食。">
+    <title>台中深呼吸｜大坑 x 后里馬場 三天兩夜深度指南</title>
+    <meta name="description" content="由 AI 導覽的台中旅遊計畫：探索大坑步道之美與后里馬場馬術魅力。包含即時天氣與活動調查。">
     
     <!-- Open Graph / Facebook / LINE -->
     <meta property="og:type" content="website">
@@ -24,7 +24,7 @@
             100% { transform: translateY(0px); }
         }
         @media print {
-            .no-print { display: none; }
+            .no-print { display: none !important; }
             body { background: white; }
             .print-break { page-break-after: always; }
         }
@@ -34,6 +34,7 @@
   "imports": {
     "react": "https://esm.sh/react@^19.2.4",
     "react/": "https://esm.sh/react@^19.2.4/",
+    "react-dom": "https://esm.sh/react-dom@^19.2.4",
     "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
     "@google/genai": "https://esm.sh/@google/genai@^1.41.0"
   }
@@ -42,5 +43,7 @@
 </head>
 <body class="bg-[#f8fafc] text-slate-900 selection:bg-indigo-100 selection:text-indigo-900">
     <div id="root"></div>
+    <!-- 核心入口腳本 -->
+    <script type="module" src="./index.tsx"></script>
 </body>
 </html>
