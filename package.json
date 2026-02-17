@@ -1,12 +1,11 @@
 
 {
   "name": "taichung-travel-planner",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Smart Travel Guide for Taichung powered by Gemini API",
   "private": true,
   "scripts": {
-    "start": "serve .",
-    "build": "echo 'Static site ready for deployment'"
+    "start": "serve ."
   },
   "dependencies": {
     "react": "^19.2.4",
